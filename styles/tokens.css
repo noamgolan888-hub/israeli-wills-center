@@ -1,0 +1,117 @@
+/*
+ * Design tokens. Values are derived from the Notariz reference screenshot
+ * (sampled: gold #E7AA2D, dark band #001A3B, top bar #262626) and translated to
+ * the brand's black / gold / white palette — the navy becomes near-black,
+ * because blue must not read as a primary colour.
+ *
+ * Components reference these variables only; no component hard-codes a colour,
+ * radius or spacing value.
+ */
+
+:root {
+  /* --- brand ---------------------------------------------------------- */
+  --ink: #0e0e10;
+  --ink-2: #191a1d;
+  --ink-3: #33343a;
+  --gold: #d6a62e;
+  --gold-hi: #e8bc52;
+  --gold-dim: #8e6b18;
+
+  /* The one accent on the site: the ribbon on the notarial seal. It appears
+     only inside the seal mark and nowhere else, so gold stays the signal
+     colour and this stays the signature. */
+  --seal: #b3271b;
+  --seal-deep: #7c1a12;
+
+  --paper: #ffffff;
+  /* Paper stock for alternating bands — a cool sheet, deliberately not cream. */
+  --sand: #f2f1ee;
+  --sand-2: #e8e6e0;
+
+  /* --- text ----------------------------------------------------------- */
+  --text: #1a1a1a;
+  --text-muted: #5c5c5c;
+  --text-faint: #7a7a7a;
+  --text-on-dark: #f4f2ee;
+  --text-on-dark-muted: #b4b0a8;
+
+  /* --- lines and surfaces --------------------------------------------- */
+  --line: #e2e0da;
+  --line-strong: #cfcbc2;
+  --line-on-dark: #2b2c30;
+  /* Section marker rule — ink, not gold, so gold keeps its meaning. */
+  --rule: #1a1b1e;
+  --surface: #ffffff;
+  --surface-alt: var(--sand);
+
+  /* --- feedback ------------------------------------------------------- */
+  --whatsapp: #25d366;
+  --whatsapp-ink: #0b6b32;
+  --danger: #9b2c2c;
+
+  /* --- spacing scale (4px base) --------------------------------------- */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 2.5rem;
+  --s-8: 3rem;
+  --s-9: 4rem;
+  --s-10: 5rem;
+  --s-11: 6.5rem;
+
+  /* Vertical rhythm for full-width sections. */
+  --section-y: clamp(3rem, 6vw, 5.5rem);
+  --section-y-lg: clamp(4rem, 8vw, 7rem);
+
+  /* --- radii ---------------------------------------------------------- */
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 14px;
+  --r-xl: 22px;
+  --r-pill: 999px;
+
+  /* --- elevation ------------------------------------------------------ */
+  --shadow-sm: 0 1px 2px rgb(17 17 17 / 6%), 0 2px 6px rgb(17 17 17 / 4%);
+  --shadow-md: 0 4px 12px rgb(17 17 17 / 8%), 0 12px 28px rgb(17 17 17 / 6%);
+  --shadow-lg: 0 10px 30px rgb(17 17 17 / 12%), 0 24px 60px rgb(17 17 17 / 10%);
+  --shadow-gold: 0 6px 20px rgb(214 166 46 / 30%);
+
+  /* --- type ----------------------------------------------------------- */
+  --font-sans: var(--font-heebo), 'Heebo', 'Assistant', 'Noto Sans Hebrew',
+    system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+
+  /* Headings only. See the note in app/layout.tsx. */
+  --font-display: var(--font-frank), 'Frank Ruhl Libre',
+    'David Libre', 'Noto Serif Hebrew', Georgia, serif;
+
+  --fs-eyebrow: 0.8125rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1.0625rem;
+  --fs-lead: clamp(1.0625rem, 0.4vw + 1rem, 1.25rem);
+  --fs-h4: clamp(1.0625rem, 0.5vw + 0.95rem, 1.25rem);
+  --fs-h3: clamp(1.3125rem, 0.9vw + 1.05rem, 1.625rem);
+  --fs-h2: clamp(1.875rem, 2.6vw + 1.1rem, 3rem);
+  --fs-h1: clamp(2.125rem, 3.4vw + 1.2rem, 3.75rem);
+  --fs-hero: clamp(2.25rem, 4.4vw + 1rem, 4.25rem);
+
+  --lh-tight: 1.18;
+  --lh-snug: 1.35;
+  --lh-body: 1.75;
+
+  /* --- layout --------------------------------------------------------- */
+  --container: 1240px;
+  --container-narrow: 820px;
+  --header-h: 84px;
+  --topbar-h: 40px;
+
+  --focus-ring: 3px solid var(--gold);
+  --focus-offset: 2px;
+}
+
+/*
+ * The site is a single light theme by design — a legal brand that must look
+ * identical to every visitor. Dark surfaces are explicit sections, not a mode.
+ */

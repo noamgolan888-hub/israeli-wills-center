@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "hero-family",
+    "src": "hero-family.jpg",
+    "stock": true,
+    "alt": "סבתא מחזיקה תינוק מוקפת בבנות המשפחה בסלון, וחלה על השולחן",
+    "category": "משפחה",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 1200
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 1200
+    },
+    "aspect": 1.5,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x1200"
+  },
+  {
+    "id": "family-generations",
+    "src": "family-generations.jpg",
+    "stock": true,
+    "alt": "משפחה משלושה דורות יושבת יחד על ספה ומביטה בתינוק",
+    "category": "משפחה",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 1200
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 1200
+    },
+    "aspect": 1.5,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x1200"
+  },
+  {
+    "id": "family-table",
+    "src": "family-table.jpg",
+    "stock": true,
+    "alt": "בני משפחה משלושה דורות סביב שולחן ארוחה משותפת",
+    "category": "פרק ב",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 1202
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 1202
+    },
+    "aspect": 1.4975,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x1202"
+  },
+  {
+    "id": "couple-senior",
+    "src": "couple-senior.jpg",
+    "stock": true,
+    "alt": "בני זוג מבוגרים מחובקים ורגועים בסלון ביתם",
+    "category": "פרק ב",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 1200
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 1200
+    },
+    "aspect": 1.5,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x1200"
+  },
+  {
+    "id": "home-consultation",
+    "src": "home-consultation.jpg",
+    "stock": true,
+    "alt": "עורך דין יושב בגובה העיניים עם בני זוג מבוגרים בסלון ומציג מסמכים",
+    "category": "פגישה",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 2696
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 2696
+    },
+    "aspect": 0.6677,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x2696"
+  },
+  {
+    "id": "lawyer-senior-woman",
+    "src": "lawyer-senior-woman.jpg",
+    "stock": true,
+    "alt": "אישה מבוגרת בפגישה בביתה מעיינת במסמך יחד עם עורך דין",
+    "category": "פגישה",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 1202
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 1202
+    },
+    "aspect": 1.4975,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x1202"
+  },
+  {
+    "id": "meeting-at-cafe",
+    "src": "meeting-at-cafe.jpg",
+    "stock": true,
+    "alt": "פגישה שקטה בבית קפה עם פנקס ועט על השולחן",
+    "category": "פגישה",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 2700
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 2700
+    },
+    "aspect": 0.6667,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x2700"
+  },
+  {
+    "id": "doctor-senior",
+    "src": "doctor-senior.jpg",
+    "stock": true,
+    "alt": "איש מבוגר עומד ומשוחח עם אשת מקצוע רפואית במרפאה",
+    "category": "כשירות",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 1200
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 1200
+    },
+    "aspect": 1.5,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x1200"
+  },
+  {
+    "id": "will-document",
+    "src": "will-document.jpg",
+    "stock": true,
+    "alt": "מסמך כתוב בכתב יד עם נוצת כתיבה וחתימה, על שולחן עץ כהה",
+    "category": "עריכת צוואה",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 2397
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 2397
+    },
+    "aspect": 0.7509,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x2397"
+  },
+  {
+    "id": "formal-document",
+    "src": "formal-document.jpg",
+    "stock": true,
+    "alt": "יד אוחזת עט מעל מסמך משפטי רשמי עם חותם מוטבע",
+    "category": "עריכת צוואה",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 2696
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 2696
+    },
+    "aspect": 0.6677,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x2696"
+  },
+  {
+    "id": "signing-will",
+    "src": "signing-will.jpg",
+    "stock": true,
+    "alt": "חתימה בעט על מסמך, ידיו של אדם בחליפה",
+    "category": "עריכת צוואה",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 2700
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 2700
+    },
+    "aspect": 0.6667,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x2700"
+  },
+  {
+    "id": "notary-stamp",
+    "src": "notary-stamp.jpg",
+    "stock": true,
+    "alt": "חותם נוטריוני מעץ עם בסיס זהב על שולחן עבודה לצד מעטפות",
+    "category": "צוואה נוטריונית",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 2583
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 2583
+    },
+    "aspect": 0.6969,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x2583"
+  },
+  {
+    "id": "notary-sealing",
+    "src": "notary-sealing.jpg",
+    "stock": true,
+    "alt": "ידיים מטביעות חותם זהב בשעווה אדומה על מסמך",
+    "category": "צוואה נוטריונית",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 2700
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 2700
+    },
+    "aspect": 0.6667,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x2700"
+  },
+  {
+    "id": "gavel",
+    "src": "gavel.jpg",
+    "stock": true,
+    "alt": "פטיש שופטים שחור עם טבעת זהב על משטח כהה",
+    "category": "התנגדויות",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 1200
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 1200
+    },
+    "aspect": 1.5,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x1200"
+  },
+  {
+    "id": "law-books",
+    "src": "law-books.jpg",
+    "stock": true,
+    "alt": "פטיש שופטים לצד ספר חוק על שולחן במשרד עורכי דין",
+    "category": "התנגדויות",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 1201
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 1201
+    },
+    "aspect": 1.4988,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x1201"
+  },
+  {
+    "id": "house-keys",
+    "src": "house-keys.jpg",
+    "stock": true,
+    "alt": "מפתחות פליז עתיקים פזורים על משטח כהה",
+    "category": "דירות ונכסים",
+    "status": "ok",
+    "box": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 1201
+    },
+    "intrinsic": {
+      "width": 1800,
+      "height": 1201
+    },
+    "aspect": 1.4988,
+    "widths": [
+      400,
+      800,
+      1200,
+      1600,
+      2000
+    ],
+    "source": "1800x1201"
+  },
+  {
+    "id": "couple-60",
+    "src": "01_Hero_משפחה/hero_couple_60.jpg",
+    "alt": "זוג בשנות השישים לחייהם יושב יחד בסלון ומחייך",
+    "category": "משפחה",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 688,
+      "height": 569
+    },
+    "intrinsic": {
+      "width": 688,
+      "height": 569
+    },
+    "aspect": 1.2091,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x581"
+  },
+  {
+    "id": "living-room",
+    "src": "01_Hero_משפחה/hero_living_room.jpg",
+    "alt": "סלון מואר בבית פרטי עם חלון גדול",
+    "category": "בית",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 688,
+      "height": 545
+    },
+    "intrinsic": {
+      "width": 688,
+      "height": 545
+    },
+    "aspect": 1.2624,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x557"
+  },
+  {
+    "id": "tel-aviv",
+    "src": "01_Hero_משפחה/hero_tel_aviv.jpg",
+    "alt": "קו החוף של תל אביב עם מגדלי מגורים",
+    "category": "ישראל",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 688,
+      "height": 579
+    },
+    "intrinsic": {
+      "width": 688,
+      "height": 579
+    },
+    "aspect": 1.1883,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x591"
+  },
+  {
+    "id": "hands-support",
+    "src": "01_Hero_משפחה/hero_olive_light.jpg",
+    "panel": 1,
+    "alt": "ידיים של בני משפחה אוחזות זו בזו",
+    "category": "משפחה",
+    "status": "ok",
+    "box": {
+      "left": 356,
+      "top": 7,
+      "width": 338,
+      "height": 306
+    },
+    "intrinsic": {
+      "width": 338,
+      "height": 306
+    },
+    "aspect": 1.1046,
+    "widths": [
+      400
+    ],
+    "source": "700x319"
+  },
+  {
+    "id": "olive-light",
+    "src": "01_Hero_משפחה/hero_olive_light.jpg",
+    "panel": 0,
+    "alt": "עץ זית בשעת אור רכה",
+    "category": "ישראל",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 7,
+      "width": 329,
+      "height": 306
+    },
+    "intrinsic": {
+      "width": 329,
+      "height": 306
+    },
+    "aspect": 1.0752,
+    "widths": [
+      400
+    ],
+    "source": "700x319"
+  },
+  {
+    "id": "hands-generations",
+    "src": "01_Hero_משפחה/hero_hands_generations.jpg",
+    "reject": "הקובץ אינו תצלום אלא גזירה מוגדלת ומטושטשת של קונספט הלוגו. לא ניתן לשימוש.",
+    "status": "rejected"
+  },
+  {
+    "id": "consultation-two-women",
+    "src": "02_עריכת_צוואה/consultation_two_women.jpg",
+    "alt": "שתי נשים בשיחת ייעוץ מעל מסמך בסלון",
+    "category": "עריכת צוואה",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 685,
+      "height": 546
+    },
+    "intrinsic": {
+      "width": 685,
+      "height": 546
+    },
+    "aspect": 1.2546,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x561"
+  },
+  {
+    "id": "couple-documents",
+    "src": "02_עריכת_צוואה/couple_documents.jpg",
+    "alt": "זוג מבוגר קורא מסמכים יחד מול מחשב נייד",
+    "category": "עריכת צוואה",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 688,
+      "height": 550
+    },
+    "intrinsic": {
+      "width": 688,
+      "height": 550
+    },
+    "aspect": 1.2509,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x565"
+  },
+  {
+    "id": "couple-portrait",
+    "src": "03_פרק_ב_ומשפחה/couple_portrait.jpg",
+    "alt": "זוג בגיל העמידה מחובק ומחייך בבית",
+    "category": "פרק ב",
+    "status": "ok",
+    "box": {
+      "left": 39,
+      "top": 6,
+      "width": 605,
+      "height": 594
+    },
+    "intrinsic": {
+      "width": 605,
+      "height": 594
+    },
+    "aspect": 1.0185,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x606"
+  },
+  {
+    "id": "parents-children",
+    "src": "03_פרק_ב_ומשפחה/parents_children.jpg",
+    "alt": "הורים וילדים מחובקים בסלון הבית",
+    "category": "פרק ב",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 671,
+      "height": 584
+    },
+    "intrinsic": {
+      "width": 671,
+      "height": 584
+    },
+    "aspect": 1.149,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x598"
+  },
+  {
+    "id": "will-and-house",
+    "src": "04_דירות_ונכסים/will_and_house.jpg",
+    "alt": "דגם בית קטן לצד ערימת מסמכים ועט",
+    "category": "דירות ונכסים",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 671,
+      "height": 510
+    },
+    "intrinsic": {
+      "width": 671,
+      "height": 510
+    },
+    "aspect": 1.3157,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x548"
+  },
+  {
+    "id": "apartment-building",
+    "src": "04_דירות_ונכסים/apartment_building.jpg",
+    "panel": 0,
+    "alt": "בניין מגורים ישראלי מודרני עם מרפסות",
+    "category": "דירות ונכסים",
+    "status": "ok",
+    "box": {
+      "left": 10,
+      "top": 6,
+      "width": 627,
+      "height": 401
+    },
+    "intrinsic": {
+      "width": 627,
+      "height": 401
+    },
+    "aspect": 1.5636,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x433"
+  },
+  {
+    "id": "israeli-living-room",
+    "src": "04_דירות_ונכסים/israeli_living_room.jpg",
+    "panel": 0,
+    "alt": "סלון מרווח בדירה ישראלית עם חלונות גדולים",
+    "category": "דירות ונכסים",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 606,
+      "height": 486
+    },
+    "intrinsic": {
+      "width": 606,
+      "height": 486
+    },
+    "aspect": 1.2469,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x523"
+  },
+  {
+    "id": "city-property",
+    "src": "04_דירות_ונכסים/city_property.jpg",
+    "alt": "מבט על שכונת מגורים עירונית",
+    "category": "דירות ונכסים",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 662,
+      "height": 523
+    },
+    "intrinsic": {
+      "width": 662,
+      "height": 523
+    },
+    "aspect": 1.2658,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x559"
+  },
+  {
+    "id": "inheritance-dispute",
+    "src": "05_התנגדויות/inheritance_dispute.jpg",
+    "panel": 0,
+    "alt": "שני צדדים בשיחה מתוחה מעל מסמכים במשרד",
+    "category": "התנגדויות",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 484,
+      "height": 493
+    },
+    "intrinsic": {
+      "width": 484,
+      "height": 493
+    },
+    "aspect": 0.9817,
+    "widths": [
+      400
+    ],
+    "source": "700x530"
+  },
+  {
+    "id": "legal-documents",
+    "src": "05_התנגדויות/legal_documents_gavel.jpg",
+    "panel": 0,
+    "alt": "מסמך משפטי ופטיש שופטים על שולחן עבודה",
+    "category": "התנגדויות",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 562,
+      "height": 490
+    },
+    "intrinsic": {
+      "width": 562,
+      "height": 490
+    },
+    "aspect": 1.1469,
+    "widths": [
+      400
+    ],
+    "source": "700x527"
+  },
+  {
+    "id": "doctor-senior-man",
+    "src": "06_כשירות_ורפואה/doctor_senior_man.jpg",
+    "alt": "רופא משוחח עם מטופל מבוגר במרפאה",
+    "category": "כשירות",
+    "status": "ok",
+    "box": {
+      "left": 11,
+      "top": 6,
+      "width": 635,
+      "height": 413
+    },
+    "intrinsic": {
+      "width": 635,
+      "height": 413
+    },
+    "aspect": 1.5375,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x429"
+  },
+  {
+    "id": "caregiver-senior-woman",
+    "src": "06_כשירות_ורפואה/caregiver_senior_woman.jpg",
+    "alt": "מטפלת מגישה כוס מים לאישה מבוגרת בסלון",
+    "category": "כשירות",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 688,
+      "height": 505
+    },
+    "intrinsic": {
+      "width": 688,
+      "height": 505
+    },
+    "aspect": 1.3624,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x526"
+  },
+  {
+    "id": "nursing-home-care",
+    "src": "06_כשירות_ורפואה/nursing_home_care.jpg",
+    "alt": "איש מבוגר בכיסא גלגלים מול חלון בבית אבות",
+    "category": "בית אבות",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 688,
+      "height": 459
+    },
+    "intrinsic": {
+      "width": 688,
+      "height": 459
+    },
+    "aspect": 1.4989,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x478"
+  },
+  {
+    "id": "hospital-room",
+    "src": "06_כשירות_ורפואה/hospital_room.jpg",
+    "alt": "חדר אשפוז שקט עם מיטה סיעודית",
+    "category": "בית חולים",
+    "status": "ok",
+    "box": {
+      "left": 16,
+      "top": 6,
+      "width": 678,
+      "height": 473
+    },
+    "intrinsic": {
+      "width": 678,
+      "height": 473
+    },
+    "aspect": 1.4334,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x492"
+  },
+  {
+    "id": "medical-form",
+    "src": "06_כשירות_ורפואה/medical_form.jpg",
+    "panel": 0,
+    "alt": "טופס רפואי על לוח כתיבה לצד סטטוסקופ",
+    "category": "כשירות",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 632,
+      "height": 515
+    },
+    "intrinsic": {
+      "width": 632,
+      "height": 515
+    },
+    "aspect": 1.2272,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x532"
+  },
+  {
+    "id": "digital-assets-phone",
+    "src": "07_דיגיטל_וחול/digital_assets_phone.jpg",
+    "panel": 1,
+    "alt": "יד מחזיקה טלפון חכם עם אפליקציות פיננסיות",
+    "category": "נכסים דיגיטליים",
+    "status": "ok",
+    "box": {
+      "left": 77,
+      "top": 6,
+      "width": 579,
+      "height": 492
+    },
+    "intrinsic": {
+      "width": 579,
+      "height": 492
+    },
+    "aspect": 1.1768,
+    "widths": [
+      400
+    ],
+    "source": "700x513"
+  },
+  {
+    "id": "laptop-phone",
+    "src": "07_דיגיטל_וחול/laptop_phone.jpg",
+    "alt": "מחשב נייד פתוח על שולחן עבודה לצד ספל",
+    "category": "נכסים דיגיטליים",
+    "status": "ok",
+    "box": {
+      "left": 27,
+      "top": 6,
+      "width": 667,
+      "height": 457
+    },
+    "intrinsic": {
+      "width": 667,
+      "height": 457
+    },
+    "aspect": 1.4595,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x478"
+  },
+  {
+    "id": "cyber-cloud",
+    "src": "07_דיגיטל_וחול/cyber_cloud.jpg",
+    "alt": "איור ענן מאובטח מעל מחשב נייד",
+    "category": "נכסים דיגיטליים",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 688,
+      "height": 562
+    },
+    "intrinsic": {
+      "width": 688,
+      "height": 562
+    },
+    "aspect": 1.2242,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "700x584"
+  },
+  {
+    "id": "meeting-at-home",
+    "src": "10_פגישה_במקום_שנוח_לכם/meeting_at_home.jpg",
+    "box": {
+      "left": 6,
+      "top": 44,
+      "width": 287,
+      "height": 405
+    },
+    "alt": "פגישה עם עורך דין לעריכת צוואה בבית הלקוח",
+    "category": "פגישה",
+    "status": "ok",
+    "intrinsic": {
+      "width": 287,
+      "height": 405
+    },
+    "aspect": 0.7086,
+    "widths": [
+      287
+    ],
+    "source": "900x457"
+  },
+  {
+    "id": "meeting-at-nursing-home",
+    "src": "10_פגישה_במקום_שנוח_לכם/meeting_at_nursing_home.jpg",
+    "alt": "פגישה עם אישה מבוגרת בבית אבות לצורך עריכת צוואה",
+    "category": "פגישה",
+    "status": "ok",
+    "box": {
+      "left": 6,
+      "top": 6,
+      "width": 888,
+      "height": 645
+    },
+    "intrinsic": {
+      "width": 888,
+      "height": 645
+    },
+    "aspect": 1.3767,
+    "widths": [
+      400,
+      800
+    ],
+    "source": "900x664"
+  }
+]

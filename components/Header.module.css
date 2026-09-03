@@ -1,0 +1,199 @@
+/* Header follows the reference: thin dark utility bar, then a white bar with
+   the logo, centred navigation and a gold contact block at the far end. */
+
+/* --------------------------------------------------------------- main bar */
+
+.header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 100;
+  background: var(--paper);
+  border-block-end: 1px solid var(--line);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-5);
+  min-height: var(--header-h);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  flex: none;
+}
+
+/* ----------------------------------------------------------------- nav */
+
+.nav {
+  display: none;
+  align-items: center;
+  gap: var(--s-1);
+  flex: 1 1 auto;
+  justify-content: center;
+}
+
+/* The full nav needs roughly 790px. Together with the logo it does not fit
+   below ~1100px, so the burger stays in charge until then. */
+@media (min-width: 69rem) {
+  .nav { display: flex; }
+}
+
+.navItem { position: relative; }
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.6rem 0.7rem;
+  border-radius: var(--r-sm);
+  color: var(--text);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.16s ease, background-color 0.16s ease;
+}
+
+.navLink:hover,
+.navItem[data-open='true'] .navLink { color: var(--gold-dim); }
+
+.navLink[aria-current='page'] {
+  color: var(--gold-dim);
+  box-shadow: inset 0 -2px 0 var(--gold);
+}
+
+/* The bar carries the logo, eight nav items and the gold phone block inside a
+   1240px container, and that container does not grow with the viewport — so
+   the compact spacing applies at every width where the nav is shown. */
+@media (min-width: 69rem) {
+  .navLink { padding: 0.6rem 0.4rem; font-size: 0.8438rem; }
+  .nav { gap: 0; }
+}
+
+.caret {
+  inline-size: 0.7rem;
+  block-size: 0.7rem;
+  transition: transform 0.18s ease;
+}
+.navItem[data-open='true'] .caret { transform: rotate(180deg); }
+
+/* -------------------------------------------------------- mega menu */
+
+.mega {
+  position: absolute;
+  inset-block-start: calc(100% + 0.6rem);
+  inset-inline-start: 50%;
+  transform: translateX(50%);
+  z-index: 120;
+  inline-size: min(62rem, calc(100vw - 3rem));
+  padding: var(--s-6);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-lg);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-6);
+}
+
+.mega[data-with-feature='true'] {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) 15rem;
+}
+
+.megaGroupTitle {
+  margin-block-end: var(--s-3);
+  padding-block-end: var(--s-2);
+  border-block-end: 1px solid var(--line);
+  color: var(--gold-dim);
+  font-size: var(--fs-eyebrow);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.megaList { display: grid; gap: 0.1rem; }
+
+.megaList a {
+  display: block;
+  padding: 0.4rem 0.5rem;
+  border-radius: var(--r-sm);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  line-height: 1.45;
+  text-decoration: none;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.megaList a:hover { background: var(--sand); color: var(--ink); }
+
+.feature {
+  display: grid;
+  gap: var(--s-3);
+  align-content: start;
+  padding: var(--s-4);
+  background: var(--ink);
+  border-radius: var(--r-md);
+  color: var(--text-on-dark);
+  text-decoration: none;
+}
+
+.featureImg {
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+}
+.featureImg img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+
+.featureTitle { color: var(--gold); font-size: 0.9375rem; font-weight: 800; }
+.featureText { color: var(--text-on-dark-muted); font-size: 0.8125rem; line-height: 1.5; }
+
+/* ------------------------------------------------------------ end block */
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  flex: none;
+}
+
+/* The gold contact block from the reference header. */
+.contactBlock {
+  display: none;
+  align-items: center;
+  gap: var(--s-3);
+  padding: 0.7rem 1.15rem;
+  background: var(--gold);
+  border-radius: var(--r-md);
+  color: var(--ink);
+  text-decoration: none;
+  transition: background-color 0.18s ease;
+}
+.contactBlock:hover { background: var(--gold-hi); }
+
+@media (min-width: 75rem) { .contactBlock { display: inline-flex; } }
+
+.contactIcon { inline-size: 1.4rem; block-size: 1.4rem; }
+.contactLabel { display: grid; line-height: 1.25; }
+.contactLabel small { font-size: 0.6875rem; font-weight: 600; opacity: 0.75; }
+.contactLabel strong { font-size: 0.9375rem; font-weight: 800; }
+
+/* ------------------------------------------------------------- burger */
+
+.burger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 44px;
+  block-size: 44px;
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-md);
+  color: var(--ink);
+}
+
+@media (min-width: 69rem) { .burger { display: none; } }
+
+.burger svg { inline-size: 1.35rem; block-size: 1.35rem; }

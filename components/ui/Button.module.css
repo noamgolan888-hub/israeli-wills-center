@@ -1,0 +1,77 @@
+.base {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  padding: 0.9rem 1.6rem;
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.18s ease, color 0.18s ease,
+    border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.base:hover { transform: translateY(-1px); }
+.base:active { transform: translateY(0); }
+
+/* Primary gold action, as used by the reference design's CTAs. */
+.gold {
+  background: var(--gold);
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+}
+.gold:hover { background: var(--gold-hi); box-shadow: var(--shadow-gold); }
+
+.dark {
+  background: var(--ink);
+  color: var(--text-on-dark);
+}
+.dark:hover { background: var(--ink-2); }
+
+.outline {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+.outline:hover { border-color: var(--ink); background: var(--sand); }
+
+/* For placing on photographs and dark bands. */
+.ghostLight {
+  background: transparent;
+  color: var(--paper);
+  border-color: rgb(255 255 255 / 45%);
+}
+.ghostLight:hover { background: rgb(255 255 255 / 12%); border-color: var(--paper); }
+
+.whatsapp {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--line);
+  box-shadow: var(--shadow-sm);
+}
+.whatsapp:hover { border-color: var(--gold); box-shadow: var(--shadow-md); }
+.whatsapp .icon { color: var(--whatsapp); }
+
+.lg { padding: 1.05rem 2rem; font-size: var(--fs-base); }
+.sm { padding: 0.6rem 1.1rem; font-size: 0.8125rem; }
+.block { width: 100%; }
+
+/* Email is inert until SITE_CONFIG.email is set. */
+.disabled {
+  background: var(--sand-2);
+  color: var(--text-faint);
+  border-color: var(--line);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+.disabled:hover { transform: none; }
+
+.icon {
+  flex: none;
+  width: 1.15em;
+  height: 1.15em;
+}

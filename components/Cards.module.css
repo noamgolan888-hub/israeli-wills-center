@@ -1,0 +1,147 @@
+/* ------------------------------------------------------------ grids */
+
+.grid { display: grid; gap: var(--s-5); }
+.grid[data-cols='2'] { grid-template-columns: 1fr; }
+.grid[data-cols='3'] { grid-template-columns: 1fr; }
+.grid[data-cols='4'] { grid-template-columns: 1fr; }
+
+@media (min-width: 34rem) {
+  .grid[data-cols='2'], .grid[data-cols='3'], .grid[data-cols='4'] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 60rem) {
+  .grid[data-cols='3'] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .grid[data-cols='4'] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---------------------------------------------------- service card */
+
+.service {
+  display: grid;
+  gap: var(--s-3);
+  align-content: start;
+  padding: var(--s-6);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.service:hover {
+  border-color: var(--gold);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.serviceIcon {
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  color: var(--gold-dim);
+}
+.serviceIcon svg { inline-size: 100%; block-size: 100%; }
+
+.serviceTitle { font-size: var(--fs-h4); font-weight: 700; }
+.serviceText { color: var(--text-muted); font-size: 0.9375rem; line-height: 1.65; }
+
+.serviceMore {
+  margin-block-start: var(--s-2);
+  color: var(--gold-dim);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+/* One promoted card per grid, filled gold — straight from the reference. */
+.service[data-featured='true'] {
+  background: var(--gold);
+  border-color: var(--gold);
+}
+.service[data-featured='true'] .serviceIcon,
+.service[data-featured='true'] .serviceMore { color: var(--ink); }
+.service[data-featured='true'] .serviceText { color: rgb(17 17 17 / 78%); }
+.service[data-featured='true']:hover { background: var(--gold-hi); }
+
+/* On the dark band every card is gold, so the grid reads as one block. */
+.onDark .service {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--ink);
+}
+
+.onDark .serviceIcon,
+.onDark .serviceMore { color: var(--ink); }
+
+.onDark .serviceText { color: rgb(17 17 17 / 78%); }
+
+.onDark .service:hover {
+  background: var(--gold-hi);
+  border-color: var(--gold-hi);
+  box-shadow: 0 10px 30px rgb(0 0 0 / 35%);
+}
+
+/* ---------------------------------------------------- article card */
+
+.article {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.article:hover {
+  border-color: var(--gold);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.articleMedia {
+  aspect-ratio: 16 / 10;
+  background: var(--sand-2);
+  overflow: hidden;
+}
+.articleMedia img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+
+.articleBody {
+  display: grid;
+  gap: var(--s-2);
+  align-content: start;
+  padding: var(--s-5);
+}
+
+.articleKicker {
+  color: var(--ink-3);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.articleTitle {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.articleText {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Text-only variant used by the long-tail Q&A pages, which have no imagery. */
+.article[data-plain='true'] { grid-template-rows: 1fr; }
+.article[data-plain='true'] .articleBody { padding: var(--s-5) var(--s-5) var(--s-6); }
+.article[data-plain='true'] .articleTitle { font-size: var(--fs-h4); }

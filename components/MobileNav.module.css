@@ -1,0 +1,103 @@
+.scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 140;
+  background: rgb(17 17 17 / 55%);
+  backdrop-filter: blur(2px);
+}
+
+.panel {
+  position: fixed;
+  inset-block: 0;
+  inset-inline-end: 0;
+  z-index: 150;
+  inline-size: min(22rem, 88vw);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  padding: var(--s-6) var(--s-5) calc(var(--s-6) + env(safe-area-inset-bottom));
+  background: var(--paper);
+  border-inline-start: 1px solid var(--line);
+  box-shadow: var(--shadow-lg);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  transform: translateX(-100%);
+  visibility: hidden;
+  transition: transform 0.24s ease, visibility 0.24s;
+}
+
+/* The panel sits at the inline-end edge, so in RTL it slides in from the left. */
+:global([dir='rtl']) .panel { transform: translateX(-100%); }
+:global([dir='ltr']) .panel { transform: translateX(100%); }
+
+.panel[data-open='true'] {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+@media (min-width: 69rem) {
+  .panel, .scrim { display: none; }
+}
+
+.list {
+  display: grid;
+  gap: var(--s-1);
+  margin-block-start: var(--s-6);
+}
+
+.group { border-block-end: 1px solid var(--line); }
+
+.groupHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+}
+
+.groupLink {
+  display: block;
+  flex: 1 1 auto;
+  padding: 0.85rem 0.25rem;
+  color: var(--text);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 40px;
+  block-size: 40px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  color: var(--text-muted);
+}
+
+.toggle svg { inline-size: 0.9rem; block-size: 0.9rem; transition: transform 0.18s ease; }
+
+.sub {
+  display: grid;
+  gap: 0.1rem;
+  padding: 0 0 var(--s-3) var(--s-2);
+}
+
+.sub a {
+  padding: 0.5rem 0.4rem;
+  border-radius: var(--r-sm);
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+  text-decoration: none;
+}
+
+.sub a:hover { background: var(--sand); color: var(--ink); }
+
+.panelActions {
+  display: grid;
+  gap: var(--s-3);
+  margin-block-start: auto;
+  padding-block-start: var(--s-5);
+  border-block-start: 1px solid var(--line);
+}

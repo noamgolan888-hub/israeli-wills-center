@@ -1,0 +1,288 @@
+/* ------------------------------------------------------------ breadcrumbs */
+
+.crumbs {
+  padding-block: var(--s-4);
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.crumbsList {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.crumbsList li { display: flex; align-items: center; gap: 0.4rem; }
+.crumbsList a { color: var(--text-muted); text-decoration: none; }
+.crumbsList a:hover { color: var(--gold-dim); text-decoration: underline; }
+.crumbsList [aria-current='page'] { color: var(--text); font-weight: 600; }
+.sep { color: var(--line-strong); }
+
+/* ---------------------------------------------------------------- header */
+
+.header {
+  display: grid;
+  gap: var(--s-4);
+  padding-block-end: var(--s-6);
+  border-block-end: 1px solid var(--line);
+}
+
+.kicker {
+  color: var(--gold-dim);
+  font-size: var(--fs-eyebrow);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.title { font-size: var(--fs-h1); }
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2) var(--s-5);
+  color: var(--text-faint);
+  font-size: 0.8125rem;
+}
+
+.metaItem { display: inline-flex; align-items: center; gap: 0.35rem; }
+.metaItem svg { inline-size: 0.95rem; block-size: 0.95rem; }
+
+.hero {
+  margin-block: var(--s-6);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  background: var(--sand-2);
+}
+.hero img { inline-size: 100%; block-size: 100%; object-fit: cover; aspect-ratio: 16 / 9; }
+
+/* ------------------------------------------------------------ answer card */
+
+/* The document opens every article with a short direct answer. It is the only
+   copy unique to each page, so it gets the most prominent treatment. */
+.answer {
+  display: grid;
+  gap: var(--s-3);
+  margin-block: var(--s-6);
+  padding: var(--s-6);
+  background: var(--sand);
+  border: 1px solid var(--line);
+  border-inline-start: 4px solid var(--gold);
+  border-radius: var(--r-md);
+}
+
+.answerLabel {
+  color: var(--gold-dim);
+  font-size: var(--fs-eyebrow);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.answerText {
+  font-size: var(--fs-lead);
+  line-height: 1.75;
+  color: var(--text);
+}
+
+/* --------------------------------------------------------------- body */
+
+.body { display: grid; gap: var(--s-6); }
+
+.sectionHeading { font-size: var(--fs-h3); margin-block-end: var(--s-3); }
+
+.body p { line-height: var(--lh-body); color: var(--text-muted); }
+.body p + p { margin-block-start: var(--s-4); }
+
+.bullets {
+  display: grid;
+  gap: var(--s-3);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.bullets li {
+  position: relative;
+  padding-inline-start: 1.6rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.bullets li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: 0.72em;
+  inline-size: 7px;
+  block-size: 7px;
+  background: var(--gold);
+  border-radius: 2px;
+  transform: rotate(45deg);
+}
+
+/* Panels whose copy is shared across the cluster are visibly framed as
+   general guidance rather than presented as writing unique to this page. */
+.shared {
+  padding: var(--s-6);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+}
+
+.sharedNote {
+  display: block;
+  margin-block-start: var(--s-4);
+  padding-block-start: var(--s-3);
+  border-block-start: 1px dashed var(--line-strong);
+  color: var(--text-faint);
+  font-size: 0.75rem;
+}
+
+/* ------------------------------------------------------------------ faq */
+
+.faq { display: grid; gap: var(--s-3); }
+
+.faqItem {
+  padding: var(--s-5);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+}
+
+.faqItem[open] { border-color: var(--gold); }
+
+.faqQuestion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  font-size: var(--fs-h4);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faqQuestion::-webkit-details-marker { display: none; }
+
+.faqQuestion::after {
+  content: '';
+  flex: none;
+  inline-size: 0.6rem;
+  block-size: 0.6rem;
+  border-inline-end: 2px solid var(--gold-dim);
+  border-block-end: 2px solid var(--gold-dim);
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+.faqItem[open] .faqQuestion::after { transform: rotate(-135deg); }
+
+.faqAnswer {
+  margin-block-start: var(--s-3);
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* -------------------------------------------------------------- sources */
+
+.sources {
+  padding: var(--s-6);
+  background: var(--sand);
+  border-radius: var(--r-md);
+}
+
+.sourcesTitle { font-size: var(--fs-h4); margin-block-end: var(--s-2); }
+.sourcesNote { color: var(--text-faint); font-size: 0.8125rem; margin-block-end: var(--s-4); }
+
+.sourcesList { display: grid; gap: var(--s-2); padding: 0; margin: 0; list-style: none; }
+
+.sourcesList a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--gold-dim);
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+
+.sourcesList svg { inline-size: 0.85rem; block-size: 0.85rem; flex: none; }
+
+/* ------------------------------------------------------ internal links */
+
+.links { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+
+.links a {
+  padding: 0.45rem 0.9rem;
+  background: var(--paper);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-pill);
+  color: var(--text);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.16s ease, color 0.16s ease;
+}
+
+.links a:hover { border-color: var(--gold); color: var(--gold-dim); }
+
+/* ------------------------------------------------------------- cta box */
+
+.cta {
+  display: grid;
+  gap: var(--s-4);
+  padding: var(--s-6);
+  background: var(--ink);
+  border-radius: var(--r-lg);
+  color: var(--text-on-dark);
+}
+
+.ctaText { color: var(--text-on-dark-muted); line-height: 1.7; }
+.ctaActions { display: flex; flex-wrap: wrap; gap: var(--s-3); }
+
+/* ------------------------------------------------------------ layout */
+
+.layout {
+  display: grid;
+  gap: var(--s-8);
+  padding-block: var(--s-6) var(--s-10);
+}
+
+@media (min-width: 64rem) {
+  .layout { grid-template-columns: minmax(0, 1fr) 19rem; align-items: start; }
+}
+
+.aside {
+  display: grid;
+  gap: var(--s-5);
+  align-content: start;
+}
+
+@media (min-width: 64rem) {
+  .aside { position: sticky; inset-block-start: calc(var(--header-h) + var(--s-5)); }
+}
+
+.asideCard {
+  padding: var(--s-5);
+  background: var(--sand);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  display: grid;
+  gap: var(--s-3);
+}
+
+.asideTitle { font-size: 1rem; font-weight: 800; }
+.asideText { color: var(--text-muted); font-size: 0.875rem; line-height: 1.6; }
+
+.disclaimer {
+  padding: var(--s-5);
+  background: var(--sand);
+  border-inline-start: 3px solid var(--line-strong);
+  border-radius: var(--r-sm);
+  color: var(--text-faint);
+  font-size: 0.8125rem;
+  line-height: 1.65;
+}

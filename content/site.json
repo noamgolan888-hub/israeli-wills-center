@@ -1,0 +1,50 @@
+{
+  "officialSources": [
+    {
+      "id": "will-deposit",
+      "label": "הפקדת צוואה – משרד המשפטים",
+      "url": "https://www.gov.il/he/service/will_deposit"
+    },
+    {
+      "id": "probate-order",
+      "label": "צו קיום צוואה – משרד המשפטים",
+      "url": "https://www.gov.il/he/service/probate_order"
+    },
+    {
+      "id": "probate-objection",
+      "label": "התנגדות לצו קיום צוואה",
+      "url": "https://www.gov.il/he/service/probate_objection"
+    },
+    {
+      "id": "probate-cancel",
+      "label": "ביטול צו קיום צוואה",
+      "url": "https://www.gov.il/he/service/probate_order_cancelation"
+    },
+    {
+      "id": "will-before-registrar",
+      "label": "עריכת צוואה בפני הרשם",
+      "url": "https://www.gov.il/he/service/last_will_edit"
+    },
+    {
+      "id": "notaries-registry",
+      "label": "מאגר נוטריונים",
+      "url": "https://www.gov.il/he/Departments/DynamicCollectors/search-notaries?skip=0"
+    },
+    {
+      "id": "notarial-will-procedure",
+      "label": "נוהל צוואה נוטריונית",
+      "url": "https://www.gov.il/BlobFolder/policy/procedue_will_1/he/procedure_notorial_will.pdf"
+    },
+    {
+      "id": "geriatrics-index",
+      "label": "אינדקס מומחים בגריאטריה – הר״י",
+      "url": "https://www.ima.org.il/doctorsindex/results.aspx?page=1&spid=42"
+    }
+  ],
+  "rulings": [
+    "דנ״א 1516/95 מרום נ׳ היועץ המשפטי לממשלה – פסק דין יסוד בהשפעה בלתי הוגנת ומבחני העזר.",
+    "ע״א 5185/93 היועץ המשפטי לממשלה נ׳ מרום – כשירות המצווה והבחנה בטיבה של צוואה.",
+    "ע״א 4902/91 גודמן נ׳ ישיבת שם – הבחנה בין השפעה לגיטימית להשפעה בלתי הוגנת."
+  ],
+  "sourcesWithoutVerifiedUrl": []
+}
