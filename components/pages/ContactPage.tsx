@@ -4,7 +4,7 @@ import { Section } from '@/components/ui/Section';
 import { Breadcrumbs } from '@/components/article/parts';
 import { WhatsAppButton, CallButton, EmailButton, PhoneLink } from '@/components/ContactActions';
 import { breadcrumbSchema, JsonLd, webPageSchema } from '@/lib/schema';
-import { EMAIL_DISABLED_NOTE } from '@/lib/siteConfig';
+import { EMAIL_DISABLED_NOTE, SITE_CONFIG, mailtoUrl } from '@/lib/siteConfig';
 import styles from './ContactPage.module.css';
 
 const MEETING_PLACES = [
@@ -67,7 +67,13 @@ export function ContactPage() {
                 </li>
                 <li>
                   <span>אימייל</span>
-                  <span className={styles.soon}>{EMAIL_DISABLED_NOTE}</span>
+                  {SITE_CONFIG.email ? (
+                    <a href={mailtoUrl() ?? undefined} className={styles.value} dir="ltr">
+                      {SITE_CONFIG.email}
+                    </a>
+                  ) : (
+                    <span className={styles.soon}>{EMAIL_DISABLED_NOTE}</span>
+                  )}
                 </li>
               </ul>
               <div className={styles.actions}>

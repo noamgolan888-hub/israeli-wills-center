@@ -102,6 +102,7 @@ export function getPrimaryNav(): NavItem[] {
       ],
     },
     { label: 'מרכז הידע', href: '/מרכז-הידע/' },
+    { label: 'פסקי דין', href: '/חדשות-ופסקי-דין/' },
     { label: 'אודות', href: '/אודות/' },
     { label: 'צור קשר', href: '/צור-קשר/' },
   ];
@@ -142,6 +143,7 @@ export function getFooterColumns(): FooterColumn[] {
         link('property'),
         link('after-death'),
         { label: 'שאלות ותשובות', href: '/שאלות-צוואה/' },
+        { label: 'חדשות ופסקי דין', href: '/חדשות-ופסקי-דין/' },
         { label: 'מרכז הידע', href: '/מרכז-הידע/' },
       ],
     },

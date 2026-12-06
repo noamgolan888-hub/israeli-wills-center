@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { getAllArticles, getCategories, getHubs } from '@/lib/content';
 import { STATIC_ROUTES } from '@/lib/routes';
 import { SITE_CONFIG } from '@/lib/siteConfig';
+import { getNews, newsPath } from '@/lib/news';
 
 /**
  * Machine-readable sitemap covering every rendered page, including all 115
@@ -30,6 +31,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: a.cluster === 'anchor' ? 0.9 : 0.6,
     })),
+    ...getNews().map((n) => ({
+      url: abs(newsPath(n)), lastModified: n.date, changeFrequency: 'yearly' as const, priority: 0.6,
+    })),
     ...STATIC_ROUTES
       // Search results are not indexable, so they stay out of the sitemap.
       .filter((r) => r.route.kind !== 'search')
@@ -37,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         url: abs(r.path),
         lastModified,
         changeFrequency: 'monthly' as const,
-        priority: r.route.kind === 'contact' || r.route.kind === 'knowledge' ? 0.8 : 0.4,
+        priority: r.route.kind === 'contact' || r.route.kind === 'knowledge' || r.route.kind === 'news' ? 0.8 : 0.4,
       })),
   ];
 }
