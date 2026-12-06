@@ -6,6 +6,7 @@
  * which the sitemap, the search index and the audits all read from.
  */
 
+import { getNews, newsPath, type NewsItem } from '@/lib/news';
 import { getAllArticles, getCategories, getHubs, type Article, type Category, type Hub } from '@/lib/content';
 
 export type Route =
@@ -17,6 +18,8 @@ export type Route =
   | { kind: 'contact' }
   | { kind: 'about' }
   | { kind: 'sitemap' }
+  | { kind: 'news' }
+  | { kind: 'news-item'; item: NewsItem }
   | { kind: 'legal'; page: LegalPageId };
 
 export type LegalPageId = 'privacy' | 'terms' | 'disclaimer' | 'accessibility';
@@ -27,6 +30,7 @@ export const STATIC_ROUTES: { path: string; route: Route; title: string }[] = [
   { path: '/מרכז-הידע/', route: { kind: 'knowledge' }, title: 'מרכז הידע' },
   { path: '/חיפוש/', route: { kind: 'search' }, title: 'חיפוש באתר' },
   { path: '/צור-קשר/', route: { kind: 'contact' }, title: 'צור קשר' },
+  { path: '/חדשות-ופסקי-דין/', route: { kind: 'news' }, title: 'חדשות ופסקי דין' },
   { path: '/אודות/', route: { kind: 'about' }, title: 'אודות' },
   { path: '/מפת-אתר/', route: { kind: 'sitemap' }, title: 'מפת אתר' },
   { path: '/מדיניות-פרטיות/', route: { kind: 'legal', page: 'privacy' }, title: 'מדיניות פרטיות' },
@@ -43,6 +47,9 @@ export function resolveRoute(segments: string[]): Route | null {
 
   const staticMatch = STATIC_ROUTES.find((r) => r.path === path);
   if (staticMatch) return staticMatch.route;
+
+  const newsItem = getNews().find((n) => newsPath(n) === path);
+  if (newsItem) return { kind: 'news-item', item: newsItem };
 
   const category = getCategories().find((c) => c.ownPage && c.path === path);
   if (category) return { kind: 'category', category };
@@ -69,6 +76,7 @@ export function getAllPaths(): string[] {
     ...STATIC_ROUTES.map((r) => r.path),
     ...getCategories().filter((c) => c.ownPage).map((c) => c.path),
     ...getAllArticles().map((a) => a.path),
+    ...getNews().map(newsPath),
   ];
 }
 

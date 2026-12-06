@@ -24,11 +24,10 @@ export const SITE_CONFIG = {
   whatsapp: '972552625128',
 
   /**
-   * No mailbox exists yet. While this is null every email CTA renders disabled
-   * with a "coming soon" note. Set it to an address and every email button
-   * across the site turns on automatically — no other file needs changing.
+   * Public mailbox. Every email button on the site uses it, and contact-form
+   * submissions are delivered to it. Set to null to switch email CTAs off.
    */
-  email: null as string | null,
+  email: 'israelnotaryexpress@gmail.com' as string | null,
 
   /** Analytics ids. Leave null until the real properties exist. */
   analytics: {
@@ -43,7 +42,9 @@ export const SITE_CONFIG = {
    * See lib/formAdapter.ts.
    */
   form: {
-    provider: null as 'resend' | 'webhook' | null,
+    // Delivers to SITE_CONFIG.email through Resend once RESEND_API_KEY is set
+    // in Vercel. Until then the form still says honestly that it is not live.
+    provider: 'resend' as 'resend' | 'webhook' | null,
   },
 } as const;
 

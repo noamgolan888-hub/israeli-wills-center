@@ -3,7 +3,7 @@ import { Logo } from '@/components/Logo';
 import { PhoneLink, WhatsAppButton, EmailButton } from '@/components/ContactActions';
 import { getFooterColumns, LEGAL_LINKS } from '@/lib/navigation';
 import { getSiteData } from '@/lib/content';
-import { SITE_CONFIG } from '@/lib/siteConfig';
+import { SITE_CONFIG, mailtoUrl } from '@/lib/siteConfig';
 import styles from './Footer.module.css';
 
 export function Footer() {
@@ -47,12 +47,18 @@ export function Footer() {
               </li>
               <li>
                 <span className={styles.contactKey}>אימייל</span>
-                <span className={styles.soon}>בקרוב</span>
+                {SITE_CONFIG.email ? (
+                  <a href={mailtoUrl() ?? undefined} className={styles.contactValue} dir="ltr">
+                    {SITE_CONFIG.email}
+                  </a>
+                ) : (
+                  <span className={styles.soon}>בקרוב</span>
+                )}
               </li>
             </ul>
             <div className={styles.footerActions}>
               <WhatsAppButton size="sm" block source="footer" />
-              <EmailButton size="sm" block source="footer" />
+              <EmailButton size="sm" tone="ghostLight" block source="footer" />
             </div>
           </div>
         </div>

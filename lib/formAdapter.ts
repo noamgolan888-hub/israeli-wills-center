@@ -67,8 +67,11 @@ export async function deliver(submission: ContactSubmission): Promise<DeliveryRe
         method: 'POST',
         headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
         body: JSON.stringify({
-          from: process.env.RESEND_FROM ?? 'website@example.invalid',
+          // Without a verified domain Resend only allows its shared sender,
+          // which can deliver to the address the Resend account was opened with.
+          from: process.env.RESEND_FROM ?? 'המרכז הישראלי לצוואות <onboarding@resend.dev>',
           to,
+          ...(submission.email ? { reply_to: submission.email } : {}),
           subject: `פנייה מהאתר: ${submission.subject}`,
           text: [
             `שם: ${submission.name}`,

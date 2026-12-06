@@ -12,6 +12,7 @@ import { ContactPage } from '@/components/pages/ContactPage';
 import { AboutPage } from '@/components/pages/AboutPage';
 import { SitemapPage } from '@/components/pages/SitemapPage';
 import { LegalPage } from '@/components/pages/LegalPage';
+import { NewsPage, NewsItemPage } from '@/components/pages/NewsPage';
 
 /**
  * Every URL except "/" is rendered here. A single catch-all keeps the Hebrew
@@ -31,6 +32,7 @@ function ogImageFor(route: Route): string | null {
   if (route.kind === 'article') return imageForArticle(route.article);
   if (route.kind === 'category') return imageForCategory(route.category.id);
   if (route.kind === 'hub') return route.hub.image;
+  if (route.kind === 'news' || route.kind === 'news-item') return 'gavel';
   return null;
 }
 
@@ -56,6 +58,10 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       title = route.hub.title;
       description = route.hub.lead;
       break;
+    case 'news-item':
+      title = route.item.title;
+      description = route.item.summary;
+      break;
     case 'category': {
       const count = getArticlesByCategory(route.category.id).length;
       title = route.category.title;
@@ -70,7 +76,9 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
           ? 'מרכז הידע: מאמרים על צוואות, ירושה, התנגדויות, כשירות ותכנון לפרק ב.'
           : route.kind === 'contact'
             ? 'יצירת קשר עם המרכז הישראלי לצוואות. ייעוץ בוואטסאפ חינם, ופגישה במקום שנוח לכם.'
-            : route.kind === 'search'
+            : route.kind === 'news'
+              ? 'תקצירים בשפה פשוטה של פסקי דין חדשים בנושא צוואות וירושה, ומה אפשר ללמוד מהם.'
+              : route.kind === 'search'
               ? 'חיפוש מהיר בכל המאמרים באתר לפי כותרת, מילות מפתח, תקציר וקטגוריה.'
               : route.kind === 'about'
                 ? 'אודות המרכז הישראלי לצוואות – מאגר ידע בעברית על צוואות וירושה.'
@@ -90,7 +98,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     alternates: { canonical: url },
     ...(robots ? { robots } : {}),
     openGraph: {
-      type: route.kind === 'article' ? 'article' : 'website',
+      type: route.kind === 'article' || route.kind === 'news-item' ? 'article' : 'website',
       title,
       description,
       url,
@@ -129,5 +137,9 @@ export default async function CatchAllPage({ params }: { params: Promise<Params>
       return <SitemapPage />;
     case 'legal':
       return <LegalPage page={route.page} />;
+    case 'news':
+      return <NewsPage />;
+    case 'news-item':
+      return <NewsItemPage item={route.item} />;
   }
 }
